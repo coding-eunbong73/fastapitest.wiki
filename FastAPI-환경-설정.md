@@ -13,8 +13,7 @@ pip install fastapi[all]
 
 ### 프로그램 작성 (books.py)
 <pre><code>
-from fastapi
-import FastAPI
+from fastapi import FastAPI
 app = FastAPI()
 
 @app.get("/")
