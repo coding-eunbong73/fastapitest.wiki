@@ -18,7 +18,7 @@ pip install fastapi[all]
 uvicorn books:app --reload
 
 ## browser에서 실행
-http://localhost:8000/       <-- api 결과
-http://localhost:8000/docs   <-- swagger
-http://localhost:8000/redoc   <-- API 문서
-http://localhost:8000/openapi.json  <-- api spec
+* http://localhost:8000/              <-- api 결과
+* http://localhost:8000/docs          <-- swagger
+* http://localhost:8000/redoc         <-- API 문서
+* http://localhost:8000/openapi.json  <-- api spec
