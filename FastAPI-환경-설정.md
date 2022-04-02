@@ -12,14 +12,14 @@ activate 실행
 pip install fastapi[all]
 
 ### 프로그램 작성 (books.py)
-"""
+`
 from fastapi import FastAPI
 app = FastAPI()
 
 @app.get("/")
 async def first_api():
     return {"message": "Hello World"}
-"""
+`
 
 ### 첫 프로그램 실행 ( virtualenv activate 환경임)
 uvicorn books:app --reload
