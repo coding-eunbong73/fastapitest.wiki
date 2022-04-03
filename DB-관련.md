@@ -19,15 +19,15 @@ sqlite3 todos.db
 
 
 ### Data Insert
-insert into todos ( title, description, priority, complete ) values ( 'Go to the store', 'Pick up eggs', 5, False);
-insert into todos ( title, description, priority, complete ) values ( 'Cut the lawn', 'Grass is getting long', 4, False);
+* insert into todos ( title, description, priority, complete ) values ( 'Go to the store', 'Pick up eggs', 5, False);
+* insert into todos ( title, description, priority, complete ) values ( 'Cut the lawn', 'Grass is getting long', 4, False);
 
 
 ### 정보확인
 select * from todos;
 
 ### 보기 좋은 모드에서 select 문 조회
-.mode column
-.mode markdown
-.mode box
-.mode table
+* .mode column
+* .mode markdown
+* .mode box
+* .mode table
